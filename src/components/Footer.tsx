@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Footer() {
@@ -5,7 +6,13 @@ export default function Footer() {
     <footer className="mt-auto border-t border-line bg-ink text-cream">
       <div className="mx-auto max-w-6xl px-6 py-16 grid gap-10 md:grid-cols-3">
         <div>
-          <p className="font-display text-2xl italic">Stoked.</p>
+          <Image
+            src="/logo/STOKED LOGOS/stoked m yellow.png"
+            alt="Stoked Mentorships"
+            width={520}
+            height={200}
+            className="h-10 w-auto mb-3"
+          />
           <p className="mt-2 text-sm text-cream/70 max-w-xs">
             Helping boys grow strong, focused, and capable — through movement,
             creativity, and real conversations.

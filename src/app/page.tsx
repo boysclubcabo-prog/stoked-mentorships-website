@@ -60,9 +60,14 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-ink/5 to-transparent" />
           <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-20">
-            <h1 className="font-poster text-gold text-6xl sm:text-8xl leading-[0.9] mb-6">
-              STOKED
-            </h1>
+            <Image
+              src="/logo/STOKED LOGOS/stoked m yellow.png"
+              alt="Stoked Mentorships"
+              width={520}
+              height={200}
+              priority
+              className="w-56 sm:w-72 h-auto mb-6"
+            />
             <p className="font-display italic text-xl sm:text-2xl text-cream max-w-xl mb-10">
               Let&apos;s find what already burns inside.
             </p>
