@@ -42,7 +42,6 @@ export default function ProgramPage({ content }: { content: ProgramContent }) {
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
           <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-16">
-            <p className={`tracked-label text-[11px] mb-4 ${accentText}`}>{eyebrow}</p>
             <Image
               src="/logo/cropped/stoked-m-yellow.png"
               alt="Stoked"
@@ -60,6 +59,7 @@ export default function ProgramPage({ content }: { content: ProgramContent }) {
         </section>
 
         <section className="mx-auto max-w-3xl px-6 py-24">
+          <p className={`tracked-label text-[11px] mb-4 ${accentText}`}>{eyebrow}</p>
           <p className="text-lg text-ink/70 leading-relaxed">{intro}</p>
         </section>
 
