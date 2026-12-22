@@ -43,11 +43,15 @@ export default function ProgramPage({ content }: { content: ProgramContent }) {
           <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
           <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-16">
             <p className={`tracked-label text-[11px] mb-4 ${accentText}`}>{eyebrow}</p>
-            <h1 className="font-display text-5xl sm:text-6xl text-cream max-w-2xl">
-              STOKED.
-              <span className="block font-display italic text-3xl sm:text-4xl mt-1">
-                {title.toLowerCase()}
-              </span>
+            <Image
+              src="/logo/cropped/stoked-m-yellow.png"
+              alt="Stoked"
+              width={910}
+              height={290}
+              className="w-40 sm:w-52 h-auto mb-2"
+            />
+            <h1 className="font-display italic text-3xl sm:text-4xl text-cream max-w-2xl">
+              {title.toLowerCase()}
             </h1>
             <p className="font-display italic text-xl sm:text-2xl text-cream/85 mt-4 max-w-xl">
               {tagline}
