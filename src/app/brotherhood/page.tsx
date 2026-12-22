@@ -9,17 +9,21 @@ export default function Brotherhood() {
       content={{
         eyebrow: "In Person · Boys Club",
         title: "Brotherhood",
-        tagline: "Not just a class — a brotherhood.",
+        tagline: "Movement, adventure, and human connection as tools for growth.",
+        heroPhoto: "/photos/circle-overhead.jpg",
+        accent: "gold",
         intro:
-          "Brotherhood helps young men grow strong, focused, and capable. Through movement, creativity, and real conversations, we guide boys to find their passions, build character, and take ownership of their lives. It's rooted in growth, responsibility, and becoming someone others can count on.",
+          "A program designed to help boys grow through movement, creativity, challenges, mentorship, and meaningful connections. We guide boys to find their passions, build character, and take ownership of their lives — rooted in growth, responsibility, and becoming someone others can count on.",
         details: [
           {
             title: "Discipline",
             body: "Mastery over self. We show boys the importance of choosing action over comfort, and staying steady when things get hard.",
+            photo: "/photos/pad-training.jpg",
           },
           {
             title: "Focus",
             body: "Directing the mind. Where attention goes, energy flows — we show boys how to stay present and choose where their mind rests.",
+            photo: "/photos/meditation-boy.jpg",
           },
           {
             title: "Adventure",

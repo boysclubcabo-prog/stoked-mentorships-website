@@ -26,9 +26,25 @@ const programs = [
 ];
 
 const pillars = [
-  { title: "Discipline", note: "Mastery over self." },
-  { title: "Focus", note: "Directing the mind." },
-  { title: "Connection", note: "Real conversations, real brotherhood." },
+  {
+    title: "Discipline",
+    note: "Mastery over self.",
+    body: "We show boys the importance of choosing action over comfort, and staying steady when things get hard. A disciplined boy learns: I am not my impulses — I choose my path.",
+    color: "bg-blue",
+  },
+  {
+    title: "Focus",
+    note: "Directing the mind.",
+    body: "Where attention goes, energy flows. We show boys how powerful it is to choose where their mind rests. A focused boy learns: my mind is a tool, not something that controls me.",
+    color: "bg-olive",
+    photo: "/photos/meditation-boy.jpg",
+  },
+  {
+    title: "Responsibility",
+    note: "Ownership of reality.",
+    body: "We show boys that their actions, words, and thoughts all carry weight. A responsible boy learns: I create my life through what I choose, every day.",
+    color: "bg-teal",
+  },
 ];
 
 export default function Home() {
@@ -39,22 +55,17 @@ export default function Home() {
         {/* Hero */}
         <section className="relative h-[88vh] min-h-[600px] w-full overflow-hidden">
           <PhotoPlaceholder
-            label="HERO PHOTO — group of boys, golden hour, beach or trail"
+            label="HERO PHOTO — boy with surfboard, beach, golden hour"
             className="absolute inset-0"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-ink/5 to-transparent" />
           <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-20">
-            <Image
-              src="/logo/STOKED LOGOS/stoked m yellow.png"
-              alt="Stoked Mentorships"
-              width={520}
-              height={200}
-              priority
-              className="w-56 sm:w-64 h-auto mb-8 opacity-95"
-            />
-            <h1 className="font-display italic text-3xl sm:text-5xl text-cream max-w-xl mb-10 leading-tight">
-              Let&apos;s find what already burns inside.
+            <h1 className="font-poster text-gold text-6xl sm:text-8xl leading-[0.9] mb-6">
+              STOKED
             </h1>
+            <p className="font-display italic text-xl sm:text-2xl text-cream max-w-xl mb-10">
+              Let&apos;s find what already burns inside.
+            </p>
             <Link
               href="/sign-up"
               className="w-fit tracked-label text-[11px] bg-cream text-ink px-7 py-4 hover:bg-gold transition-colors"
@@ -82,7 +93,7 @@ export default function Home() {
 
         {/* Programs */}
         <section className="mx-auto max-w-6xl px-6 py-28">
-          <p className="tracked-label text-[11px] text-stone mb-3">The Programs</p>
+          <p className="tracked-label text-[11px] text-rust mb-3">The Programs</p>
           <h2 className="font-display text-4xl sm:text-5xl mb-16">
             Three ways in.
           </h2>
@@ -98,10 +109,10 @@ export default function Home() {
                   className="h-64 w-full border-0 border-b border-line"
                 />
                 <div className="p-8 flex-1 flex flex-col">
-                  <p className="tracked-label text-[10px] text-stone mb-3">{p.tag}</p>
+                  <p className="tracked-label text-[10px] text-ink/50 mb-3">{p.tag}</p>
                   <h3 className="font-display text-2xl mb-3">{p.title}</h3>
                   <p className="text-sm text-ink/60 flex-1 leading-relaxed">{p.copy}</p>
-                  <span className="tracked-label text-[11px] mt-8 group-hover:text-gold transition-colors">
+                  <span className="tracked-label text-[11px] mt-8 group-hover:text-rust transition-colors">
                     Learn More →
                   </span>
                 </div>
@@ -117,11 +128,30 @@ export default function Home() {
             <h2 className="font-display text-4xl sm:text-5xl mb-16 max-w-2xl">
               Movement + creativity + mentorship + adventure.
             </h2>
-            <div className="grid gap-12 sm:grid-cols-3">
+            <div className="grid gap-px bg-cream/10 sm:grid-cols-3">
               {pillars.map((pillar) => (
-                <div key={pillar.title} className="border-t border-cream/15 pt-6">
-                  <h3 className="font-display text-2xl mb-2">{pillar.title}</h3>
-                  <p className="text-cream/55 text-sm">{pillar.note}</p>
+                <div key={pillar.title} className={`${pillar.color} flex flex-col`}>
+                  {pillar.photo ? (
+                    <div className="relative h-56 w-full">
+                      <Image
+                        src={pillar.photo}
+                        alt={pillar.title}
+                        fill
+                        className="object-cover grayscale"
+                      />
+                    </div>
+                  ) : (
+                    <div className="h-56" />
+                  )}
+                  <div className="p-8 flex-1">
+                    <h3 className="font-display italic text-3xl mb-2 text-cream">
+                      {pillar.title}
+                    </h3>
+                    <p className="tracked-label text-[10px] text-cream/70 mb-4">
+                      {pillar.note}
+                    </p>
+                    <p className="text-sm text-cream/80 leading-relaxed">{pillar.body}</p>
+                  </div>
                 </div>
               ))}
             </div>

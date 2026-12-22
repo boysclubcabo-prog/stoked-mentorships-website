@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
@@ -8,27 +9,44 @@ export type ProgramContent = {
   title: string;
   tagline: string;
   intro: string;
-  details: { title: string; body: string }[];
+  details: { title: string; body: string; photo?: string }[];
   format: { label: string; value: string }[];
+  heroPhoto?: string;
+  accent?: "gold" | "blue" | "olive" | "teal" | "rust";
 };
 
 export default function ProgramPage({ content }: { content: ProgramContent }) {
-  const { eyebrow, title, tagline, intro, details, format } = content;
+  const { eyebrow, title, tagline, intro, details, format, heroPhoto, accent } = content;
+  const accentClasses: Record<NonNullable<ProgramContent["accent"]>, string> = {
+    gold: "text-gold",
+    blue: "text-blue",
+    olive: "text-olive",
+    teal: "text-teal",
+    rust: "text-rust",
+  };
+  const accentText = accentClasses[accent ?? "gold"];
 
   return (
     <>
       <Nav />
       <main>
         <section className="relative h-[64vh] min-h-[460px] w-full overflow-hidden">
-          <PhotoPlaceholder
-            label={`${title.toUpperCase()} HERO PHOTO`}
-            className="absolute inset-0"
-          />
+          {heroPhoto ? (
+            <Image src={heroPhoto} alt={title} fill priority className="object-cover" />
+          ) : (
+            <PhotoPlaceholder
+              label={`${title.toUpperCase()} HERO PHOTO`}
+              className="absolute inset-0"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
           <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-16">
-            <p className="tracked-label text-[11px] text-gold mb-4">{eyebrow}</p>
+            <p className={`tracked-label text-[11px] mb-4 ${accentText}`}>{eyebrow}</p>
             <h1 className="font-display text-5xl sm:text-6xl text-cream max-w-2xl">
-              {title}
+              STOKED.
+              <span className="block font-display italic text-3xl sm:text-4xl mt-1">
+                {title.toLowerCase()}
+              </span>
             </h1>
             <p className="font-display italic text-xl sm:text-2xl text-cream/85 mt-4 max-w-xl">
               {tagline}
@@ -44,6 +62,11 @@ export default function ProgramPage({ content }: { content: ProgramContent }) {
           <div className="grid gap-12 md:grid-cols-3">
             {details.map((d) => (
               <div key={d.title} className="border-t border-line pt-6">
+                {d.photo && (
+                  <div className="relative h-48 w-full mb-6">
+                    <Image src={d.photo} alt={d.title} fill className="object-cover" />
+                  </div>
+                )}
                 <h3 className="font-display text-2xl mb-3">{d.title}</h3>
                 <p className="text-sm text-ink/60 leading-relaxed">{d.body}</p>
               </div>

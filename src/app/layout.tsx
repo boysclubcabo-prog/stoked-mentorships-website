@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Anton, Bitter, Inter } from "next/font/google";
 import "./globals.css";
 
-const fraunces = Fraunces({
+const bitter = Bitter({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["700", "900"],
   style: ["normal", "italic"],
+});
+
+const anton = Anton({
+  variable: "--font-poster",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 const inter = Inter({
@@ -24,7 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${inter.variable} h-full antialiased`}
+      className={`${bitter.variable} ${anton.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-ink font-body">
         {children}
