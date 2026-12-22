@@ -13,7 +13,7 @@ export default function Nav() {
       <div className="mx-auto max-w-6xl px-6 py-5 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Image
-            src="/logo/cropped/header-light.png"
+            src="/logo/cropped/header-dark.png"
             alt="Stoked Mentorships"
             width={1281}
             height={120}
