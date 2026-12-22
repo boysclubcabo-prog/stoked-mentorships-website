@@ -9,8 +9,8 @@ const links = [
 
 export default function Nav() {
   return (
-    <header className="sticky top-0 z-50 bg-cream/90 backdrop-blur border-b border-ink/10">
-      <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
+    <header className="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-line">
+      <div className="mx-auto max-w-6xl px-6 py-5 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Image
             src="/logo/STOKED LOGOS/header-dark.png"
@@ -18,19 +18,19 @@ export default function Nav() {
             width={180}
             height={40}
             priority
-            className="h-8 w-auto"
+            className="h-7 w-auto"
           />
         </Link>
-        <nav className="hidden md:flex items-center gap-8 tracked-label text-xs text-ink/80">
+        <nav className="hidden md:flex items-center gap-10 tracked-label text-[11px] text-ink/70">
           {links.map((link) => (
-            <Link key={link.href} href={link.href} className="hover:text-rust transition-colors">
+            <Link key={link.href} href={link.href} className="hover:text-ink transition-colors">
               {link.label}
             </Link>
           ))}
         </nav>
         <Link
           href="/sign-up"
-          className="tracked-label text-xs bg-ink text-cream px-5 py-3 rounded-full hover:bg-rust transition-colors"
+          className="tracked-label text-[11px] border border-ink px-5 py-2.5 hover:bg-ink hover:text-cream transition-colors"
         >
           Sign Up
         </Link>

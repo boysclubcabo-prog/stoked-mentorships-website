@@ -1,22 +1,17 @@
 import type { Metadata } from "next";
-import { Anton, Archivo, Caveat } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 
-const anton = Anton({
+const fraunces = Fraunces({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400", "500"],
+  style: ["normal", "italic"],
 });
 
-const archivo = Archivo({
+const inter = Inter({
   variable: "--font-body",
   subsets: ["latin"],
-});
-
-const caveat = Caveat({
-  variable: "--font-accent",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -29,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${anton.variable} ${archivo.variable} ${caveat.variable} h-full antialiased`}
+      className={`${fraunces.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-ink font-body">
         {children}

@@ -2,10 +2,10 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="mt-auto border-t border-ink/10 bg-ink text-cream">
-      <div className="mx-auto max-w-6xl px-6 py-14 grid gap-10 md:grid-cols-3">
+    <footer className="mt-auto border-t border-line bg-ink text-cream">
+      <div className="mx-auto max-w-6xl px-6 py-16 grid gap-10 md:grid-cols-3">
         <div>
-          <p className="font-display text-2xl tracking-wide">STOKED.</p>
+          <p className="font-display text-2xl italic">Stoked.</p>
           <p className="mt-2 text-sm text-cream/70 max-w-xs">
             Helping boys grow strong, focused, and capable — through movement,
             creativity, and real conversations.

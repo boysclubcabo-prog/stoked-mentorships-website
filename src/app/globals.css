@@ -1,25 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --color-cream: #f6efe1;
-  --color-ink: #1f2733;
-  --color-gold: #f4d35e;
-  --color-blue: #3d5a80;
-  --color-rust: #c1502e;
-  --color-olive: #5c6b47;
+  --color-cream: #faf8f4;
+  --color-ink: #16181d;
+  --color-stone: #8a8780;
+  --color-gold: #d4af37;
+  --color-line: rgba(22, 24, 29, 0.1);
 }
 
 @theme inline {
   --color-cream: var(--color-cream);
   --color-ink: var(--color-ink);
+  --color-stone: var(--color-stone);
   --color-gold: var(--color-gold);
-  --color-blue: var(--color-blue);
-  --color-rust: var(--color-rust);
-  --color-olive: var(--color-olive);
+  --color-line: var(--color-line);
 
   --font-display: var(--font-display);
   --font-body: var(--font-body);
-  --font-accent: var(--font-accent);
 }
 
 body {
@@ -29,16 +26,12 @@ body {
 
 .font-display {
   font-family: var(--font-display);
-  letter-spacing: 0.01em;
-}
-
-.font-accent {
-  font-family: var(--font-accent);
+  letter-spacing: -0.01em;
 }
 
 .tracked-label {
   font-family: var(--font-body);
   text-transform: uppercase;
-  letter-spacing: 0.18em;
-  font-weight: 600;
+  letter-spacing: 0.16em;
+  font-weight: 500;
 }
