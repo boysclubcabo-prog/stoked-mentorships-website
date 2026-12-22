@@ -13,12 +13,12 @@ export default function Nav() {
       <div className="mx-auto max-w-6xl px-6 py-5 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Image
-            src="/logo/STOKED LOGOS/header-light.png"
+            src="/logo/cropped/header-light.png"
             alt="Stoked Mentorships"
-            width={180}
-            height={40}
+            width={1281}
+            height={120}
             priority
-            className="h-7 w-auto"
+            className="h-6 w-auto"
           />
         </Link>
         <nav className="hidden md:flex items-center gap-10 tracked-label text-[11px] text-ink/70">

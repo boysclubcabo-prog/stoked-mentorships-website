@@ -64,10 +64,10 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/15 to-transparent" />
           <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-20">
             <Image
-              src="/logo/STOKED LOGOS/stoked m yellow.png"
+              src="/logo/cropped/stoked-m-yellow.png"
               alt="Stoked Mentorships"
-              width={520}
-              height={200}
+              width={910}
+              height={290}
               priority
               className="w-56 sm:w-72 h-auto mb-6"
             />

@@ -7,11 +7,11 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-6 py-16 grid gap-10 md:grid-cols-3">
         <div>
           <Image
-            src="/logo/STOKED LOGOS/stoked m yellow.png"
+            src="/logo/cropped/stoked-m-yellow.png"
             alt="Stoked Mentorships"
-            width={520}
-            height={200}
-            className="h-10 w-auto mb-3"
+            width={910}
+            height={290}
+            className="h-12 w-auto mb-3"
           />
           <p className="mt-2 text-sm text-cream/70 max-w-xs">
             Helping boys grow strong, focused, and capable — through movement,

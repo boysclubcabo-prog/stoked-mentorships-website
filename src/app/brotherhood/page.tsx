@@ -10,7 +10,7 @@ export default function Brotherhood() {
         eyebrow: "In Person · Boys Club",
         title: "Brotherhood",
         tagline: "Movement, adventure, and human connection as tools for growth.",
-        heroPhoto: "/photos/circle-overhead.jpg",
+        heroPhoto: "/photos/hero-circle.jpg",
         accent: "gold",
         intro:
           "A program designed to help boys grow through movement, creativity, challenges, mentorship, and meaningful connections. We guide boys to find their passions, build character, and take ownership of their lives — rooted in growth, responsibility, and becoming someone others can count on.",
