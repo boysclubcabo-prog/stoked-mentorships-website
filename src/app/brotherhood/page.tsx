@@ -18,7 +18,7 @@ export default function Brotherhood() {
           {
             title: "Discipline",
             body: "Mastery over self. We show boys the importance of choosing action over comfort, and staying steady when things get hard.",
-            photo: "/photos/pad-training.jpg",
+            photo: "/photos/pads-23.jpg",
           },
           {
             title: "Focus",
@@ -28,8 +28,10 @@ export default function Brotherhood() {
           {
             title: "Adventure",
             body: "Surfing, hiking, boxing, art, and workshops led by real mentors — building confidence through real experiences, not lectures.",
+            photo: "/photos/pads-20.jpg",
           },
         ],
+        gallery: ["/photos/pads-21.jpg", "/photos/pads-22.jpg", "/photos/pads-24.jpg"],
         format: [
           { label: "Location", value: "San José del Cabo, Baja California Sur" },
           { label: "Format", value: "In-person, weekly sessions" },

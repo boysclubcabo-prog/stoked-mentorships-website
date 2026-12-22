@@ -13,10 +13,11 @@ export type ProgramContent = {
   format: { label: string; value: string }[];
   heroPhoto?: string;
   accent?: "gold" | "blue" | "olive" | "teal" | "rust";
+  gallery?: string[];
 };
 
 export default function ProgramPage({ content }: { content: ProgramContent }) {
-  const { eyebrow, title, tagline, intro, details, format, heroPhoto, accent } = content;
+  const { eyebrow, title, tagline, intro, details, format, heroPhoto, accent, gallery } = content;
   const accentClasses: Record<NonNullable<ProgramContent["accent"]>, string> = {
     gold: "text-gold",
     blue: "text-blue",
@@ -57,6 +58,18 @@ export default function ProgramPage({ content }: { content: ProgramContent }) {
         <section className="mx-auto max-w-3xl px-6 py-24">
           <p className="text-lg text-ink/70 leading-relaxed">{intro}</p>
         </section>
+
+        {gallery && gallery.length > 0 && (
+          <section className="mx-auto max-w-6xl px-6 pb-24">
+            <div className="grid gap-px bg-line sm:grid-cols-3">
+              {gallery.map((src) => (
+                <div key={src} className="relative h-72 w-full bg-cream">
+                  <Image src={src} alt="" fill className="object-cover" />
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section className="mx-auto max-w-6xl px-6 pb-24">
           <div className="grid gap-12 md:grid-cols-3">
