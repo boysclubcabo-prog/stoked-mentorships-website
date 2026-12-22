@@ -28,10 +28,9 @@ export default function Brotherhood() {
           {
             title: "Adventure",
             body: "Surfing, hiking, boxing, art, and workshops led by real mentors — building confidence through real experiences, not lectures.",
-            photo: "/photos/pads-20.jpg",
+            photo: "/photos/pads-24.jpg",
           },
         ],
-        gallery: ["/photos/pads-21.jpg", "/photos/pads-22.jpg", "/photos/pads-24.jpg"],
         format: [
           { label: "Location", value: "San José del Cabo, Baja California Sur" },
           { label: "Format", value: "In-person, weekly sessions" },
