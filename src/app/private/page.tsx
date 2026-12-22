@@ -10,6 +10,7 @@ export default function Private() {
         eyebrow: "1-on-1 · Online · Boys Only",
         title: "Private",
         tagline: "Personalized mentorship, one on one.",
+        accent: "teal",
         intro:
           "Private is personalized 1-on-1 mentorship designed to help a young man feel more grounded, confident, and connected to himself. Through real conversation, breathwork, and accountability, we help him build healthy habits, manage emotions, discover his passions, and create lasting momentum in life.",
         details: [

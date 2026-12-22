@@ -10,6 +10,7 @@ export default function OnlineBrotherhood() {
         eyebrow: "Group · Online",
         title: "Online Brotherhood",
         tagline: "The brotherhood, wherever you are.",
+        accent: "blue",
         intro:
           "Online Brotherhood brings the same pillars — discipline, focus, and real connection — to boys anywhere. Weekly group video sessions guided by real mentors, built around honest conversation, accountability, and community, not just screen time.",
         details: [
