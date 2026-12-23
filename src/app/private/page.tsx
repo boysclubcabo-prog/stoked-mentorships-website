@@ -178,10 +178,14 @@ export default function Private() {
             <h2 className="font-display text-4xl sm:text-5xl mb-6">
               Character is worth investing in.
             </h2>
-            <PhotoPlaceholder
-              label="Teen reflecting quietly at an outdoor basketball court"
-              className="h-56 w-full"
-            />
+            <div className="relative h-56 w-full">
+              <Image
+                src="/private-mentorship/focus.jpg"
+                alt="Teens laughing together outdoors"
+                fill
+                className="object-cover grayscale"
+              />
+            </div>
             <p className="text-xs text-ink/40 mt-2">Illustrative photograph.</p>
           </div>
           <div>
