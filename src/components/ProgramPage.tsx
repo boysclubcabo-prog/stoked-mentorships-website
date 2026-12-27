@@ -9,7 +9,7 @@ export type ProgramContent = {
   title: string;
   tagline: string;
   intro: string;
-  details: { title: string; body: string; photo?: string }[];
+  details: { title: string; body: string; photo?: string; photoPosition?: string }[];
   format: { label: string; value: string }[];
   heroPhoto?: string;
   accent?: "gold" | "blue" | "olive" | "teal" | "rust";
@@ -80,8 +80,14 @@ export default function ProgramPage({ content }: { content: ProgramContent }) {
             {details.map((d) => (
               <div key={d.title} className="border-t border-line pt-6">
                 {d.photo && (
-                  <div className="relative h-48 w-full mb-6">
-                    <Image src={d.photo} alt={d.title} fill className="object-cover" />
+                  <div className="relative h-64 w-full mb-6">
+                    <Image
+                      src={d.photo}
+                      alt={d.title}
+                      fill
+                      className="object-cover"
+                      style={d.photoPosition ? { objectPosition: d.photoPosition } : undefined}
+                    />
                   </div>
                 )}
                 <h3 className="font-display text-2xl mb-3">{d.title}</h3>

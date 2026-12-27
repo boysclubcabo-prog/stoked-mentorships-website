@@ -19,16 +19,19 @@ export default function Brotherhood() {
             title: "Discipline",
             body: "Mastery over self. We show boys the importance of choosing action over comfort, and staying steady when things get hard.",
             photo: "/photos/pads-23.jpg",
+            photoPosition: "center 22%",
           },
           {
             title: "Focus",
             body: "Directing the mind. Where attention goes, energy flows — we show boys how to stay present and choose where their mind rests.",
             photo: "/photos/meditation-boy.jpg",
+            photoPosition: "center 20%",
           },
           {
             title: "Adventure",
             body: "Surfing, hiking, boxing, art, and workshops led by real mentors — building confidence through real experiences, not lectures.",
-            photo: "/photos/pads-24.jpg",
+            photo: "/photos/hiking.jpg",
+            photoPosition: "center 55%",
           },
         ],
         format: [
