@@ -18,8 +18,7 @@ const pillars = [
     fire: "Discover",
     title: "Find the Stoke",
     body: "Explore what brings you alive: curiosity, passions, strengths and direction.",
-    photo: null,
-    photoLabel: "Teen practicing guitar in a sunlit room",
+    photo: "/private-mentorship/guitar.webp",
     color: "bg-blue",
   },
   {
