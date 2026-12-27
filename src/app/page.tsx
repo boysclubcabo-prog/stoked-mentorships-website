@@ -3,6 +3,7 @@ import Image from "next/image";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import PhotoPlaceholder from "@/components/PhotoPlaceholder";
+import PillarsSection from "@/components/PillarsSection";
 
 const programs = [
   {
@@ -22,28 +23,6 @@ const programs = [
     title: "Private",
     tag: "1-on-1 · Online",
     copy: "Personalized mentorship designed to help young men feel more grounded, confident, and connected to themselves — one on one.",
-  },
-];
-
-const pillars = [
-  {
-    title: "Discipline",
-    note: "Mastery over self.",
-    body: "We show boys the importance of choosing action over comfort, and staying steady when things get hard. A disciplined boy learns: I am not my impulses — I choose my path.",
-    color: "bg-blue",
-  },
-  {
-    title: "Focus",
-    note: "Directing the mind.",
-    body: "Where attention goes, energy flows. We show boys how powerful it is to choose where their mind rests. A focused boy learns: my mind is a tool, not something that controls me.",
-    color: "bg-olive",
-    photo: "/photos/meditation-boy.jpg",
-  },
-  {
-    title: "Responsibility",
-    note: "Ownership of reality.",
-    body: "We show boys that their actions, words, and thoughts all carry weight. A responsible boy learns: I create my life through what I choose, every day.",
-    color: "bg-teal",
   },
 ];
 
@@ -130,41 +109,7 @@ export default function Home() {
         </section>
 
         {/* Pillars */}
-        <section className="bg-ink text-cream">
-          <div className="mx-auto max-w-6xl px-6 py-28">
-            <p className="tracked-label text-[11px] text-gold mb-3">Methodology</p>
-            <h2 className="font-display text-4xl sm:text-5xl mb-16 max-w-2xl">
-              Movement + creativity + mentorship + adventure.
-            </h2>
-            <div className="grid gap-px bg-cream/10 sm:grid-cols-3">
-              {pillars.map((pillar) => (
-                <div key={pillar.title} className={`${pillar.color} flex flex-col`}>
-                  {pillar.photo ? (
-                    <div className="relative h-56 w-full">
-                      <Image
-                        src={pillar.photo}
-                        alt={pillar.title}
-                        fill
-                        className="object-cover grayscale"
-                      />
-                    </div>
-                  ) : (
-                    <div className="h-56" />
-                  )}
-                  <div className="p-8 flex-1">
-                    <h3 className="font-display italic text-3xl mb-2 text-cream">
-                      {pillar.title}
-                    </h3>
-                    <p className="tracked-label text-[10px] text-cream/70 mb-4">
-                      {pillar.note}
-                    </p>
-                    <p className="text-sm text-cream/80 leading-relaxed">{pillar.body}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <PillarsSection />
 
         {/* CTA */}
         <section className="mx-auto max-w-6xl px-6 py-32 text-center">

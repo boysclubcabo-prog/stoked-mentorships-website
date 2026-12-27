@@ -12,19 +12,19 @@ export default function OnlineBrotherhood() {
         tagline: "The brotherhood, wherever you are.",
         accent: "blue",
         intro:
-          "Online Brotherhood brings the same pillars — discipline, focus, and real connection — to boys anywhere. Weekly group video sessions guided by real mentors, built around honest conversation, accountability, and community, not just screen time.",
+          "Online Brotherhood brings the same pillars — discipline, focus, and real connection — to boys anywhere. Weekly group video sessions guided by real mentors, where boys build community, set goals together, and challenge each other to follow through — from morning routines to keeping their room clean.",
         details: [
           {
             title: "Real Conversation",
             body: "Small group video sessions where boys can be honest about what they're going through, guided by a mentor who's actually listening.",
           },
           {
-            title: "Accountability",
-            body: "Weekly check-ins and challenges that build the habit of following through — with a group of peers doing the same.",
+            title: "Shared Goals",
+            body: "Boys set their own goals — big or small — and check in on each other's progress every week, not just their own.",
           },
           {
-            title: "Community",
-            body: "A brotherhood that doesn't depend on geography — boys supporting boys, wherever they log in from.",
+            title: "Everyday Accountability",
+            body: "The habit of following through, practiced on ordinary things — a morning routine, a clean room, a commitment kept — with a group doing the same.",
           },
         ],
         format: [

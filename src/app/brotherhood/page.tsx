@@ -1,46 +1,158 @@
 import type { Metadata } from "next";
-import ProgramPage from "@/components/ProgramPage";
+import Image from "next/image";
+import Link from "next/link";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
+import PillarsSection from "@/components/PillarsSection";
 
 export const metadata: Metadata = { title: "Brotherhood — Stoked Mentorships" };
 
+const details = [
+  {
+    title: "Discipline",
+    body: "Mastery over self. We show boys the importance of choosing action over comfort, and staying steady when things get hard.",
+    photo: "/photos/pads-23.jpg",
+    photoPosition: "center 22%",
+  },
+  {
+    title: "Focus",
+    body: "Directing the mind. Where attention goes, energy flows — we show boys how to stay present and choose where their mind rests.",
+    photo: "/photos/meditation-boy.jpg",
+    photoPosition: "center 20%",
+  },
+  {
+    title: "Adventure",
+    body: "Surfing, hiking, boxing, art, and workshops led by real mentors — building confidence through real experiences, not lectures.",
+    photo: "/photos/hiking.jpg",
+    photoPosition: "center 55%",
+  },
+];
+
+const format = [
+  { label: "Location", value: "San José del Cabo, Baja California Sur" },
+  { label: "Format", value: "In-person, weekly sessions" },
+  { label: "Ages", value: "Boys, 8–17" },
+  { label: "Includes", value: "MasterMentor workshops, retreats, group activities" },
+];
+
 export default function Brotherhood() {
   return (
-    <ProgramPage
-      content={{
-        eyebrow: "In Person · Boys Club",
-        title: "Brotherhood",
-        tagline: "Movement, adventure, and human connection as tools for growth.",
-        heroPhoto: "/photos/hero-circle.jpg",
-        accent: "gold",
-        intro:
-          "A program designed to help boys grow through movement, creativity, challenges, mentorship, and meaningful connections. We guide boys to find their passions, build character, and take ownership of their lives — rooted in growth, responsibility, and becoming someone others can count on.",
-        details: [
-          {
-            title: "Discipline",
-            body: "Mastery over self. We show boys the importance of choosing action over comfort, and staying steady when things get hard.",
-            photo: "/photos/pads-23.jpg",
-            photoPosition: "center 22%",
-          },
-          {
-            title: "Focus",
-            body: "Directing the mind. Where attention goes, energy flows — we show boys how to stay present and choose where their mind rests.",
-            photo: "/photos/meditation-boy.jpg",
-            photoPosition: "center 20%",
-          },
-          {
-            title: "Adventure",
-            body: "Surfing, hiking, boxing, art, and workshops led by real mentors — building confidence through real experiences, not lectures.",
-            photo: "/photos/hiking.jpg",
-            photoPosition: "center 55%",
-          },
-        ],
-        format: [
-          { label: "Location", value: "San José del Cabo, Baja California Sur" },
-          { label: "Format", value: "In-person, weekly sessions" },
-          { label: "Ages", value: "Boys, 8–17" },
-          { label: "Includes", value: "MasterMentor workshops, retreats, group activities" },
-        ],
-      }}
-    />
+    <>
+      <Nav />
+      <main>
+        {/* Hero */}
+        <section className="relative h-[64vh] min-h-[460px] w-full overflow-hidden">
+          <Image src="/photos/hero-circle.jpg" alt="Brotherhood" fill priority className="object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
+          <div className="relative h-full mx-auto max-w-6xl px-6 flex flex-col justify-end pb-16">
+            <Image
+              src="/logo/cropped/stoked-m-yellow.png"
+              alt="Stoked"
+              width={910}
+              height={290}
+              className="w-40 sm:w-52 h-auto mb-2"
+            />
+            <h1 className="font-display italic text-3xl sm:text-4xl text-cream max-w-2xl">
+              brotherhood
+            </h1>
+            <p className="font-display italic text-xl sm:text-2xl text-cream/85 mt-4 max-w-xl">
+              Movement, adventure, and human connection as tools for growth.
+            </p>
+          </div>
+        </section>
+
+        {/* Intro */}
+        <section className="mx-auto max-w-3xl px-6 py-24">
+          <p className="tracked-label text-[11px] mb-4 text-gold">In Person · Boys Club</p>
+          <p className="text-lg text-ink/70 leading-relaxed">
+            A program designed to help boys grow through movement, creativity, challenges,
+            mentorship, and meaningful connections. We guide boys to find their passions, build
+            character, and take ownership of their lives — rooted in growth, responsibility, and
+            becoming someone others can count on.
+          </p>
+        </section>
+
+        {/* In-Person / Online split */}
+        <section className="border-y border-line">
+          <div className="grid sm:grid-cols-2">
+            <div className="p-10 sm:p-14 border-b sm:border-b-0 sm:border-r border-line">
+              <p className="tracked-label text-[11px] text-gold mb-3">In Person</p>
+              <h2 className="font-display text-3xl mb-4">Brotherhood</h2>
+              <p className="text-sm text-ink/60 leading-relaxed mb-6">
+                Weekly in-person sessions in San José del Cabo — movement, adventure, and real
+                conversation, side by side with a mentor and a group of other boys.
+              </p>
+              <span className="tracked-label text-[11px] text-ink/40">You&apos;re reading this one</span>
+            </div>
+            <Link
+              href="/online-brotherhood"
+              className="group p-10 sm:p-14 flex flex-col hover:bg-ink/[0.02] transition-colors"
+            >
+              <p className="tracked-label text-[11px] text-blue mb-3">Online</p>
+              <h2 className="font-display text-3xl mb-4">Online Brotherhood</h2>
+              <p className="text-sm text-ink/60 leading-relaxed mb-6 flex-1">
+                Can&apos;t make it in person? The same brotherhood, in a weekly video call — boys
+                building community, setting goals, and holding each other accountable, wherever
+                they log in from.
+              </p>
+              <span className="tracked-label text-[11px] group-hover:text-rust transition-colors">
+                Learn More →
+              </span>
+            </Link>
+          </div>
+        </section>
+
+        {/* Details */}
+        <section className="mx-auto max-w-6xl px-6 py-24">
+          <div className="grid gap-12 md:grid-cols-3">
+            {details.map((d) => (
+              <div key={d.title} className="border-t border-line pt-6">
+                <div className="relative h-64 w-full mb-6">
+                  <Image
+                    src={d.photo}
+                    alt={d.title}
+                    fill
+                    className="object-cover"
+                    style={{ objectPosition: d.photoPosition }}
+                  />
+                </div>
+                <h3 className="font-display text-2xl mb-3">{d.title}</h3>
+                <p className="text-sm text-ink/60 leading-relaxed">{d.body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Philosophy / Pillars */}
+        <PillarsSection />
+
+        {/* Format details */}
+        <section className="bg-ink text-cream">
+          <div className="mx-auto max-w-4xl px-6 py-24">
+            <p className="tracked-label text-[11px] text-gold mb-8">The Details</p>
+            <div className="grid gap-6 sm:grid-cols-2">
+              {format.map((f) => (
+                <div key={f.label} className="flex justify-between border-b border-cream/15 pb-4">
+                  <span className="tracked-label text-[11px] text-cream/50">{f.label}</span>
+                  <span className="text-sm text-right">{f.value}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* CTA */}
+        <section className="mx-auto max-w-6xl px-6 py-32 text-center">
+          <h2 className="font-display text-4xl sm:text-5xl mb-8">Ready for Brotherhood?</h2>
+          <Link
+            href="/sign-up"
+            className="tracked-label text-[11px] border border-ink px-8 py-4 hover:bg-ink hover:text-cream transition-colors inline-block"
+          >
+            Sign Up
+          </Link>
+        </section>
+      </main>
+      <Footer />
+    </>
   );
 }
