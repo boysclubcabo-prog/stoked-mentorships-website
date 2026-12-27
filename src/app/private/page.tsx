@@ -20,6 +20,7 @@ const pillars = [
     body: "Explore what brings you alive: curiosity, passions, strengths and direction.",
     photo: "/private-mentorship/guitar.webp",
     color: "bg-blue",
+    keepColor: true,
   },
   {
     fire: "Practice",
@@ -263,7 +264,12 @@ export default function Private() {
                 <div key={p.title} className={`${p.color} flex flex-col`}>
                   <div className="relative h-40 w-full">
                     {p.photo ? (
-                      <Image src={p.photo} alt={p.photoLabel ?? p.title} fill className="object-cover grayscale" />
+                      <Image
+                        src={p.photo}
+                        alt={p.photoLabel ?? p.title}
+                        fill
+                        className={`object-cover ${p.keepColor ? "" : "grayscale"}`}
+                      />
                     ) : (
                       <PhotoPlaceholder label={p.photoLabel ?? p.title} className="absolute inset-0" />
                     )}
