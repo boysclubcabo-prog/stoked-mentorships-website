@@ -18,6 +18,7 @@ const programs = [
     title: "Online Brotherhood",
     tag: "Group · Online",
     copy: "The brotherhood, wherever you are. Weekly group mentorship sessions built on the same pillars — discipline, focus, and real connection.",
+    photo: "/photos/online-brotherhood-call.webp",
   },
   {
     href: "/private",

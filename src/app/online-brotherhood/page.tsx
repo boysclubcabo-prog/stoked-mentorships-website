@@ -10,6 +10,7 @@ export default function OnlineBrotherhood() {
         eyebrow: "Group · Online",
         title: "Online Brotherhood",
         tagline: "The brotherhood, wherever you are.",
+        heroPhoto: "/photos/online-brotherhood-call.webp",
         accent: "blue",
         intro:
           "Online Brotherhood brings the same pillars — discipline, focus, and real connection — to boys anywhere. Weekly group video sessions guided by real mentors, where boys build community, set goals together, and challenge each other to follow through — from morning routines to keeping their room clean.",
