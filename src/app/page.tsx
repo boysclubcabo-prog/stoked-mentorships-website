@@ -11,6 +11,7 @@ const programs = [
     title: "Brotherhood",
     tag: "In Person · San José del Cabo",
     copy: "Boys Club helps young men grow strong, focused, and capable. Through movement, creativity, and real conversations, we guide boys to find their passions, build character, and take ownership of their lives.",
+    photo: "/photos/huddle-brotherhood.webp",
   },
   {
     href: "/online-brotherhood",
@@ -91,10 +92,21 @@ export default function Home() {
                 href={p.href}
                 className="group flex flex-col bg-cream hover:bg-ink/[0.02] transition-colors"
               >
-                <PhotoPlaceholder
-                  label={`${p.title.toUpperCase()} PHOTO`}
-                  className="h-64 w-full border-0 border-b border-line"
-                />
+                {p.photo ? (
+                  <div className="relative h-64 w-full border-b border-line">
+                    <Image
+                      src={p.photo}
+                      alt={p.title}
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                ) : (
+                  <PhotoPlaceholder
+                    label={`${p.title.toUpperCase()} PHOTO`}
+                    className="h-64 w-full border-0 border-b border-line"
+                  />
+                )}
                 <div className="p-8 flex-1 flex flex-col">
                   <p className="tracked-label text-[10px] text-ink/50 mb-3">{p.tag}</p>
                   <h3 className="font-display text-2xl mb-3">{p.title}</h3>
