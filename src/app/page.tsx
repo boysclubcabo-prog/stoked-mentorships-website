@@ -25,6 +25,7 @@ const programs = [
     title: "Private",
     tag: "1-on-1 · Online",
     copy: "Personalized mentorship designed to help young men feel more grounded, confident, and connected to themselves — one on one.",
+    photo: "/photos/private-1on1-call.webp",
   },
 ];
 

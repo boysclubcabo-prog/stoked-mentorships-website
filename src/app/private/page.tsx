@@ -219,9 +219,11 @@ export default function Private() {
           <div className="grid gap-12 md:grid-cols-2 mt-12">
             <div className="bg-blue text-cream">
               <div className="relative h-48 w-full">
-                <PhotoPlaceholder
-                  label="Teen connecting with a mentor over a laptop at his desk"
-                  className="absolute inset-0"
+                <Image
+                  src="/photos/private-1on1-call.webp"
+                  alt="Teen connecting with a mentor over a laptop at his desk"
+                  fill
+                  className="object-cover"
                 />
               </div>
               <div className="p-8">
