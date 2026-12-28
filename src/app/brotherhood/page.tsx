@@ -4,6 +4,8 @@ import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import PillarsSection from "@/components/PillarsSection";
+import SessionFlow from "@/components/SessionFlow";
+import ProgramCompare from "@/components/ProgramCompare";
 
 export const metadata: Metadata = { title: "Brotherhood — Stoked Mentorships" };
 
@@ -33,6 +35,35 @@ const format = [
   { label: "Format", value: "In-person, weekly sessions" },
   { label: "Ages", value: "Boys, 8–17" },
   { label: "Includes", value: "MasterMentor workshops, retreats, group activities" },
+];
+
+const sessionSteps = [
+  { title: "Arrival & Connection", body: "Boys reconnect with one another and settle into a sense of presence and belonging." },
+  { title: "Opening Circle", body: "Share intentions, check in, and set a collective purpose for the day." },
+  { title: "Regulate", body: "Movement, breathwork or grounding practices to build awareness and presence." },
+  { title: "Challenge & Elevate", body: "Physical, creative or outdoor experiences that build focus, courage and perseverance." },
+  { title: "Brotherhood & Leadership", body: "Teamwork, responsibility, healthy competition and mutual support." },
+  { title: "Closing Circle", body: "Reflect, recognize victories, and carry the lessons into the week ahead." },
+];
+
+const experiences = [
+  "Boxing and martial arts",
+  "Strength and functional movement",
+  "Yoga and mindfulness",
+  "Team challenges and games",
+  "Surfing and ocean experiences",
+  "Hiking and outdoor exploration",
+  "Music and creative expression",
+  "Journaling and reflection circles",
+];
+
+const cultivates = [
+  "Belonging without needing to pretend to be someone else.",
+  "Strength without aggression.",
+  "Confidence without arrogance.",
+  "Discipline without shame.",
+  "Leadership through responsibility.",
+  "Courage through meaningful challenges.",
 ];
 
 export default function Brotherhood() {
@@ -65,10 +96,14 @@ export default function Brotherhood() {
         <section className="mx-auto max-w-3xl px-6 py-24">
           <p className="tracked-label text-[11px] mb-4 text-gold">In Person · Boys Club</p>
           <p className="text-lg text-ink/70 leading-relaxed">
-            A program designed to help boys grow through movement, creativity, challenges,
-            mentorship, and meaningful connections. We guide boys to find their passions, build
-            character, and take ownership of their lives — rooted in growth, responsibility, and
-            becoming someone others can count on.
+            Brotherhood isn&apos;t a sports club or a fitness class. It&apos;s a real-world
+            environment, away from everyday distractions, where boys move, explore, create,
+            challenge themselves and build genuine relationships.
+          </p>
+          <p className="text-ink/70 leading-relaxed mt-4">
+            The activities — surfing, boxing, hiking, creative work — are the tools. The
+            relationships they build along the way are the foundation. The character they
+            develop is the point.
           </p>
         </section>
 
@@ -125,6 +160,49 @@ export default function Brotherhood() {
 
         {/* Philosophy / Pillars */}
         <PillarsSection />
+
+        {/* Session flow */}
+        <SessionFlow
+          eyebrow="What happens during a session"
+          heading={<>Structure, <span className="italic">not a script.</span></>}
+          intro="Every gathering follows the same rhythm — connection, regulation, challenge and reflection — even as the activities themselves change week to week."
+          steps={sessionSteps}
+          accent="text-gold"
+        />
+
+        {/* Experiences & what it cultivates */}
+        <section className="bg-ink/[0.03] border-y border-line">
+          <div className="mx-auto max-w-6xl px-6 py-24 grid gap-14 md:grid-cols-2">
+            <div>
+              <p className="tracked-label text-[11px] text-rust mb-5">Experiences we may use</p>
+              <ul className="grid gap-y-3 text-sm text-ink/70">
+                {experiences.map((item) => (
+                  <li key={item} className="flex gap-3 border-t border-line pt-3">
+                    <span className="text-gold font-bold">·</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-[11px] text-ink/40 mt-5">
+                Activities vary by group, location and age. What matters is how they build
+                character, not how many we offer.
+              </p>
+            </div>
+            <div>
+              <p className="tracked-label text-[11px] text-rust mb-5">What Brotherhood cultivates</p>
+              <ul className="grid gap-y-3 text-sm text-ink/70">
+                {cultivates.map((item) => (
+                  <li key={item} className="flex gap-3 border-t border-line pt-3">
+                    <span className="text-gold font-bold">·</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <ProgramCompare />
 
         {/* Format details */}
         <section className="bg-ink text-cream">

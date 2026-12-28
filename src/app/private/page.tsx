@@ -4,6 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import PhotoPlaceholder from "@/components/PhotoPlaceholder";
 import PillarsSection from "@/components/PillarsSection";
+import ProgramCompare from "@/components/ProgramCompare";
 
 export const metadata: Metadata = {
   title: "Private Online Mentorship — Stoked Mentorships",
@@ -31,16 +32,26 @@ const notFitList = [
 
 const steps = [
   { title: "Connect", body: "Check in honestly. What is going well, what is difficult, what matters today?" },
-  { title: "Reflect and review", body: "Look back at commitments and what he learned from the past week." },
-  { title: "Take meaningful action", body: "Move, create, plan, journal, practice a skill or work through a real-life challenge." },
-  { title: "Set a challenge", body: "Agree on a realistic next step that he owns and can carry into his week." },
-  { title: "Follow through", body: "Return to the goal, recognize progress and adjust together." },
+  { title: "Regulate", body: "Slow down and reset — movement, breathwork, mindfulness or simply organizing his space." },
+  { title: "Reflect", body: "Review commitments, habits and what he learned from the past week." },
+  { title: "Elevate", body: "Take meaningful action — a project, a skill, a real-life challenge, a responsibility." },
+  { title: "Commit", body: "Agree on a realistic mission he owns and can carry into his week." },
+];
+
+const realLife = [
+  "Making his bed and organizing his room.",
+  "Morning and evening routines.",
+  "Movement, yoga or exercise.",
+  "Journaling and setting intentions.",
+  "Starting a small business or creative project.",
+  "Developing a musical or artistic skill.",
+  "Honest conversations about everyday challenges.",
 ];
 
 const progressList = [
   { title: "Individual goals", body: "Set small, realistic commitments based on his interests and family priorities." },
   { title: "Consistent accountability", body: "Review commitments and challenges each session. Celebrate effort and honest reflection." },
-  { title: "Observable progress", body: "Look for more initiative, consistent habits, participation and follow-through." },
+  { title: "Observable progress", body: "Greater initiative, more consistent habits, willingness to face challenges and more intentional communication." },
   { title: "Parent check-ins", body: "Share meaningful updates and discuss how to support growth at home while honoring the student's trust and safety." },
 ];
 
@@ -256,6 +267,21 @@ export default function Private() {
               ))}
             </ol>
           </div>
+          <div className="mt-16 border-t border-line pt-10">
+            <p className="tracked-label text-[11px] text-rust mb-5">What this looks like in real life</p>
+            <ul className="grid gap-x-10 gap-y-3 sm:grid-cols-2 text-sm text-ink/70">
+              {realLife.map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span className="text-blue font-bold">·</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-ink/50 mt-6 max-w-2xl">
+              Ordinary experiences, repeated with intention — that&apos;s where the real
+              development happens.
+            </p>
+          </div>
         </section>
 
         {/* Progress & parent involvement */}
@@ -349,6 +375,8 @@ export default function Private() {
             </div>
           </div>
         </section>
+
+        <ProgramCompare />
 
         {/* Founder */}
         <section id="founder" className="mx-auto max-w-6xl px-6 py-24 grid gap-14 md:grid-cols-2 md:items-center">
